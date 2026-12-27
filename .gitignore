@@ -1,0 +1,26 @@
+# Local private signing configuration (never commit!)
+Config/Local.xcconfig
+
+# Downloaded build helper binaries
+Tools/bin/
+
+# Xcode user-specific & build artifacts
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+dist/
+*.xcarchive
+*.ipa
+*.dmg
+*.pkg
+*.sha256
+*.dSYM.zip
+*.dSYM
+
+# macOS clutter
+.DS_Store
+._*
+*.swp
+*.log

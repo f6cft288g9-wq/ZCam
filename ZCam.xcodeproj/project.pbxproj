@@ -1,0 +1,927 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0062D8171EB6DC7F7B524117 /* HEVCEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45261A82249383CB44A311B4 /* HEVCEncoder.swift */; };
+		00ACFF9A90DD8D4EA4F1CEC7 /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */; };
+		057141D8B4458708E081D279 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7003D23E1E7A037FC2C26 /* Models.swift */; };
+		09A2FFD76224A965B3EA5CE5 /* StreamServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */; };
+		0B22F89C6A9C792984F73706 /* FileVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC6957C926A90EB56D3D454 /* FileVerifier.swift */; };
+		10288CBFAEC97CA9AFC5DE22 /* Usbmux.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2880196F0270B43D7477445A /* Usbmux.swift */; };
+		10CB409859EF7D541E4A6BF5 /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */; };
+		1765A5A6835A71E56E2BC11E /* PhoneController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ED9A1FA2287663384ADDB84 /* PhoneController.swift */; };
+		1CB0F05EC38FD66989CBB4EF /* PhoneLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = E06E49061A5269CA122582A5 /* PhoneLink.swift */; };
+		2AC8429B9EB153E1F118F43E /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BEE08752DAF9ACEAF990DC6 /* main.swift */; };
+		2B6726D0CADCFE0E2C20F4FA /* BinaryIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D291A652E838C03720D6EDA /* BinaryIO.swift */; };
+		2F3E5FC1B66F28DF5EA3B2E1 /* HEVCEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45261A82249383CB44A311B4 /* HEVCEncoder.swift */; };
+		351FC3EF74F2C90ACCCD91CC /* Usbmux.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2880196F0270B43D7477445A /* Usbmux.swift */; };
+		362F4957A107F66C02A1E183 /* PreviewRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 683A656CC5B74A5BA202B62C /* PreviewRenderer.swift */; };
+		397F45FA7742D55A5DBE426E /* StreamServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */; };
+		3CEABEE61C0AB10E2EB84CB7 /* PhoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73EAC3ED865B5104DD694B9 /* PhoneView.swift */; };
+		3D5B8239DF8A9DC8EE0E3F56 /* StreamServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */; };
+		3EC6BE91BA0CCC90CE7AE3E3 /* MediaPayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D73359295C2F0D74F1938A /* MediaPayloads.swift */; };
+		41223EB60F5E8E698CF55DB7 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E963E9C065FFA1062F7A215F /* Recorder.swift */; };
+		41C767832DCB6752496B171D /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7003D23E1E7A037FC2C26 /* Models.swift */; };
+		467F548D26DFEADE09CA27DF /* MediaPayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D73359295C2F0D74F1938A /* MediaPayloads.swift */; };
+		48CE9231493BA0B2FD3EDE4B /* ConnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DA919CE4E68B3D9B31623AC /* ConnectionManager.swift */; };
+		48DAA1F35BCF6AFC67A3FB34 /* MediaAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31023FE4313BE65B192D46F7 /* MediaAssembler.swift */; };
+		4FAD0F439803DA4CA808C083 /* ProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18851B7EEA07AAD63EDA363B /* ProtocolTests.swift */; };
+		5153E43C0C7F88D8AD85C64B /* BinaryIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D291A652E838C03720D6EDA /* BinaryIO.swift */; };
+		56137BB1AE2F3A871ABA3112 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 057CA3A47EB31273F1EF3E59 /* ContentView.swift */; };
+		5758CAD6C283944AF04B6535 /* ControlPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13932B6F21B53EA26C3639EE /* ControlPanel.swift */; };
+		58E9BBE6D4BE1F1BEFBF5956 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7003D23E1E7A037FC2C26 /* Models.swift */; };
+		5E798A782291C280B9D67403 /* BinaryIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D291A652E838C03720D6EDA /* BinaryIO.swift */; };
+		62CF9234FA1209B5D896A655 /* CameraController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149006F4F535ECBC7EEBCB63 /* CameraController.swift */; };
+		6411ADA632860C0666BE16D5 /* HEVCEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45261A82249383CB44A311B4 /* HEVCEncoder.swift */; };
+		6BA01B307BF417B1CB7CB0FB /* StreamServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */; };
+		70C5DBD9116B18763B0D9E44 /* ByteStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE20F87166985BEA3D69A11 /* ByteStream.swift */; };
+		7AEADC73181FD5247B414376 /* FileVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC6957C926A90EB56D3D454 /* FileVerifier.swift */; };
+		83C99EE6EA326750931BBF98 /* PreviewArea.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0079D3B1540F1DA5BA019CEA /* PreviewArea.swift */; };
+		85CB2EA47070177BB6EE595A /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E963E9C065FFA1062F7A215F /* Recorder.swift */; };
+		8EA7274263D0EECDEF7284AF /* ConnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DA919CE4E68B3D9B31623AC /* ConnectionManager.swift */; };
+		8FE52ED3D800A52657193C55 /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DE60F6E7CFA7DD75A770BD /* SessionController.swift */; };
+		9386BA85F3E08AEAC88B1D36 /* FileVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC6957C926A90EB56D3D454 /* FileVerifier.swift */; };
+		9725F163F3B30C085C532595 /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DE60F6E7CFA7DD75A770BD /* SessionController.swift */; };
+		9B7AA50EF6BBBB56AEF6DCBD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D03518463FEE3DBF52CA23EC /* Assets.xcassets */; };
+		9D626251DF5F69CBAD597B2C /* StreamServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */; };
+		9F3CC6DD35D05CF317FAA68E /* MediaPayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D73359295C2F0D74F1938A /* MediaPayloads.swift */; };
+		9F5574B497C17B29FC530B32 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7003D23E1E7A037FC2C26 /* Models.swift */; };
+		A244F895E228D222A24990F6 /* ConnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DA919CE4E68B3D9B31623AC /* ConnectionManager.swift */; };
+		A4544796DCFBD9A058D14944 /* BinaryIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D291A652E838C03720D6EDA /* BinaryIO.swift */; };
+		A7B5336049592C73DAC283F2 /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */; };
+		AC0F72A6D21190EBCD6D2AEE /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */; };
+		AC42F1FF2B6214F38F2D2B7E /* MediaAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31023FE4313BE65B192D46F7 /* MediaAssembler.swift */; };
+		AC9BAFB6EBB619780528AF97 /* HEVCEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45261A82249383CB44A311B4 /* HEVCEncoder.swift */; };
+		AD6540A575E006FEA4687EEF /* Usbmux.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2880196F0270B43D7477445A /* Usbmux.swift */; };
+		B4A15990E26258E9101538BD /* ByteStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE20F87166985BEA3D69A11 /* ByteStream.swift */; };
+		B80C3838C72B9F176C14A8A6 /* MediaPayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D73359295C2F0D74F1938A /* MediaPayloads.swift */; };
+		BB49D7388EDF9A965C9B2783 /* HEVCEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45261A82249383CB44A311B4 /* HEVCEncoder.swift */; };
+		BEE38DD66F7DB437AB25C79B /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DE60F6E7CFA7DD75A770BD /* SessionController.swift */; };
+		C3915A24F40C1BB0F26F135B /* WireProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */; };
+		C7C5F6B007D1322BF5F43AFC /* BinaryIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D291A652E838C03720D6EDA /* BinaryIO.swift */; };
+		C83DC774150440ECA09D535B /* PhoneLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = E06E49061A5269CA122582A5 /* PhoneLink.swift */; };
+		C90216A40773E3419138CF8B /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C8254C36528B001D2F05B48 /* AppModel.swift */; };
+		C92D0265504135602108F257 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACB969A441316A0D201BB68 /* main.swift */; };
+		CE0A9738558D73D7F8ACB0A2 /* PhoneLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = E06E49061A5269CA122582A5 /* PhoneLink.swift */; };
+		CFC6BD691EB4C3FC506DE9C3 /* AudioPCM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 097ECF915E5267A467EB608C /* AudioPCM.swift */; };
+		E107B6828BD661E728D88A06 /* MediaAssembler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31023FE4313BE65B192D46F7 /* MediaAssembler.swift */; };
+		E45E715743756E3404017B92 /* MediaPayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D73359295C2F0D74F1938A /* MediaPayloads.swift */; };
+		EB734C420757EDD922D66C5B /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E963E9C065FFA1062F7A215F /* Recorder.swift */; };
+		F5F4E162432F8120807947D0 /* ByteStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE20F87166985BEA3D69A11 /* ByteStream.swift */; };
+		F6D47A3EAB00F5974E3F1379 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 077057095503F8593BB5FDA3 /* Assets.xcassets */; };
+		FA44BB82E771098B477A5865 /* ZCamMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AC878F32A0D4C23AC458A9F /* ZCamMacApp.swift */; };
+		FBB1D7306B12A89D90661AAB /* ZCamPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7201B1EAE8E8A74DDE4D6698 /* ZCamPhoneApp.swift */; };
+		FEF76E37534338579275926A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7003D23E1E7A037FC2C26 /* Models.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0079D3B1540F1DA5BA019CEA /* PreviewArea.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewArea.swift; sourceTree = "<group>"; };
+		00D73359295C2F0D74F1938A /* MediaPayloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaPayloads.swift; sourceTree = "<group>"; };
+		057CA3A47EB31273F1EF3E59 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		077057095503F8593BB5FDA3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		08B4F8FFC0F4243D615B0532 /* ZCamRec */ = {isa = PBXFileReference; includeInIndex = 0; path = ZCamRec; sourceTree = BUILT_PRODUCTS_DIR; };
+		097ECF915E5267A467EB608C /* AudioPCM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPCM.swift; sourceTree = "<group>"; };
+		13932B6F21B53EA26C3639EE /* ControlPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanel.swift; sourceTree = "<group>"; };
+		149006F4F535ECBC7EEBCB63 /* CameraController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraController.swift; sourceTree = "<group>"; };
+		169C8A44913D86A6375C9382 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		18851B7EEA07AAD63EDA363B /* ProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolTests.swift; sourceTree = "<group>"; };
+		1C8254C36528B001D2F05B48 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		27E7003D23E1E7A037FC2C26 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2880196F0270B43D7477445A /* Usbmux.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Usbmux.swift; sourceTree = "<group>"; };
+		2D291A652E838C03720D6EDA /* BinaryIO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinaryIO.swift; sourceTree = "<group>"; };
+		31023FE4313BE65B192D46F7 /* MediaAssembler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaAssembler.swift; sourceTree = "<group>"; };
+		45261A82249383CB44A311B4 /* HEVCEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HEVCEncoder.swift; sourceTree = "<group>"; };
+		51BF5A5DA5612B64BF7CD26B /* ZCamMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZCamMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EC6957C926A90EB56D3D454 /* FileVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileVerifier.swift; sourceTree = "<group>"; };
+		683A656CC5B74A5BA202B62C /* PreviewRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewRenderer.swift; sourceTree = "<group>"; };
+		6914639FBCBC9FFFC0AEDF06 /* ZCamMock */ = {isa = PBXFileReference; includeInIndex = 0; path = ZCamMock; sourceTree = BUILT_PRODUCTS_DIR; };
+		7201B1EAE8E8A74DDE4D6698 /* ZCamPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZCamPhoneApp.swift; sourceTree = "<group>"; };
+		8AC878F32A0D4C23AC458A9F /* ZCamMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZCamMacApp.swift; sourceTree = "<group>"; };
+		8BE20F87166985BEA3D69A11 /* ByteStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteStream.swift; sourceTree = "<group>"; };
+		8BEE08752DAF9ACEAF990DC6 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		8ED9A1FA2287663384ADDB84 /* PhoneController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneController.swift; sourceTree = "<group>"; };
+		9DA919CE4E68B3D9B31623AC /* ConnectionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionManager.swift; sourceTree = "<group>"; };
+		A547B24D1D51DEA7FFD0CD89 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+		A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamServer.swift; sourceTree = "<group>"; };
+		A6CB725527CE165646C4CBE5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AC58FE2AF5B8DE20FB434CEB /* ZCamTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZCamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC078613D8176DFD28515159 /* ZCamPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ZCamPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1DE60F6E7CFA7DD75A770BD /* SessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionController.swift; sourceTree = "<group>"; };
+		CACB969A441316A0D201BB68 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		D03518463FEE3DBF52CA23EC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireProtocol.swift; sourceTree = "<group>"; };
+		E06E49061A5269CA122582A5 /* PhoneLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneLink.swift; sourceTree = "<group>"; };
+		E963E9C065FFA1062F7A215F /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		F73EAC3ED865B5104DD694B9 /* PhoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		25D960B5667F31C683B8B600 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				057CA3A47EB31273F1EF3E59 /* ContentView.swift */,
+				13932B6F21B53EA26C3639EE /* ControlPanel.swift */,
+				0079D3B1540F1DA5BA019CEA /* PreviewArea.swift */,
+				683A656CC5B74A5BA202B62C /* PreviewRenderer.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		2A5B57D92BAF97B3A9500E69 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1C8254C36528B001D2F05B48 /* AppModel.swift */,
+				D03518463FEE3DBF52CA23EC /* Assets.xcassets */,
+				169C8A44913D86A6375C9382 /* Info.plist */,
+				8AC878F32A0D4C23AC458A9F /* ZCamMacApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		300B1DB9424AC35D382DA389 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				2A5B57D92BAF97B3A9500E69 /* App */,
+				5A5A337EC0AF148A689B073C /* Core */,
+				25D960B5667F31C683B8B600 /* UI */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		3C1B0A0262731568BC0F64D5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				077057095503F8593BB5FDA3 /* Assets.xcassets */,
+				A6CB725527CE165646C4CBE5 /* Info.plist */,
+				8ED9A1FA2287663384ADDB84 /* PhoneController.swift */,
+				7201B1EAE8E8A74DDE4D6698 /* ZCamPhoneApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3C5AA3C8CD4C048442714173 /* MockSender */ = {
+			isa = PBXGroup;
+			children = (
+				8BEE08752DAF9ACEAF990DC6 /* main.swift */,
+			);
+			path = MockSender;
+			sourceTree = "<group>";
+		};
+		5A5A337EC0AF148A689B073C /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				8BE20F87166985BEA3D69A11 /* ByteStream.swift */,
+				9DA919CE4E68B3D9B31623AC /* ConnectionManager.swift */,
+				5EC6957C926A90EB56D3D454 /* FileVerifier.swift */,
+				31023FE4313BE65B192D46F7 /* MediaAssembler.swift */,
+				E06E49061A5269CA122582A5 /* PhoneLink.swift */,
+				E963E9C065FFA1062F7A215F /* Recorder.swift */,
+				C1DE60F6E7CFA7DD75A770BD /* SessionController.swift */,
+				2880196F0270B43D7477445A /* Usbmux.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		5B725EA049C4A48B55BC97D7 /* RecCLI */ = {
+			isa = PBXGroup;
+			children = (
+				CACB969A441316A0D201BB68 /* main.swift */,
+			);
+			path = RecCLI;
+			sourceTree = "<group>";
+		};
+		6ADF6759E03E708B31F14060 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F73EAC3ED865B5104DD694B9 /* PhoneView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		6B7C61E1DB0A902232534690 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				18851B7EEA07AAD63EDA363B /* ProtocolTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		86ACFE778CDF79AA453CE4F2 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				3C1B0A0262731568BC0F64D5 /* App */,
+				B5B0DEB9A3095FAE13BEE6E8 /* Capture */,
+				6ADF6759E03E708B31F14060 /* UI */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		A3B6A23931FF244329BAAA68 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A547B24D1D51DEA7FFD0CD89 /* Project.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		B5B0DEB9A3095FAE13BEE6E8 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				097ECF915E5267A467EB608C /* AudioPCM.swift */,
+				149006F4F535ECBC7EEBCB63 /* CameraController.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		D16FB639FF6ACA2FF7DF95A8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				51BF5A5DA5612B64BF7CD26B /* ZCamMac.app */,
+				6914639FBCBC9FFFC0AEDF06 /* ZCamMock */,
+				BC078613D8176DFD28515159 /* ZCamPhone.app */,
+				08B4F8FFC0F4243D615B0532 /* ZCamRec */,
+				AC58FE2AF5B8DE20FB434CEB /* ZCamTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D1FE48863A62BB77DAF9867E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2D291A652E838C03720D6EDA /* BinaryIO.swift */,
+				45261A82249383CB44A311B4 /* HEVCEncoder.swift */,
+				00D73359295C2F0D74F1938A /* MediaPayloads.swift */,
+				27E7003D23E1E7A037FC2C26 /* Models.swift */,
+				A6B30DC55E2A7E3D0D691536 /* StreamServer.swift */,
+				DD6EE58A5A422F82A828FF30 /* WireProtocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F5127E7B71569E4B222CECFA /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				3C5AA3C8CD4C048442714173 /* MockSender */,
+				5B725EA049C4A48B55BC97D7 /* RecCLI */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		F78215712C0AA51556F87613 = {
+			isa = PBXGroup;
+			children = (
+				A3B6A23931FF244329BAAA68 /* Config */,
+				86ACFE778CDF79AA453CE4F2 /* iOS */,
+				300B1DB9424AC35D382DA389 /* macOS */,
+				D1FE48863A62BB77DAF9867E /* Shared */,
+				6B7C61E1DB0A902232534690 /* Tests */,
+				F5127E7B71569E4B222CECFA /* Tools */,
+				D16FB639FF6ACA2FF7DF95A8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		40855C4422CDEE066FA1A7D6 /* ZCamRec */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 90C01CF404B940F71A0D6849 /* Build configuration list for PBXNativeTarget "ZCamRec" */;
+			buildPhases = (
+				0E11F138784DA0E1CE1F486E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZCamRec;
+			packageProductDependencies = (
+			);
+			productName = ZCamRec;
+			productReference = 08B4F8FFC0F4243D615B0532 /* ZCamRec */;
+			productType = "com.apple.product-type.tool";
+		};
+		4B84CAEAE75A09B96520E1A9 /* ZCamMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89A20AD028BF70B3AE3FE0DB /* Build configuration list for PBXNativeTarget "ZCamMac" */;
+			buildPhases = (
+				0CA07530E347F2D45CF164A3 /* Sources */,
+				06987C2B15B48F429ADCD5B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZCamMac;
+			packageProductDependencies = (
+			);
+			productName = ZCamMac;
+			productReference = 51BF5A5DA5612B64BF7CD26B /* ZCamMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		67D23CEABB4AEE2EE1278D85 /* ZCamMock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9D2004E3F42F17733F9B3C2 /* Build configuration list for PBXNativeTarget "ZCamMock" */;
+			buildPhases = (
+				B6FDC1BA5CC0CB206C733959 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZCamMock;
+			packageProductDependencies = (
+			);
+			productName = ZCamMock;
+			productReference = 6914639FBCBC9FFFC0AEDF06 /* ZCamMock */;
+			productType = "com.apple.product-type.tool";
+		};
+		81A018C81E29ECF1BF307FA1 /* ZCamTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEB30F8D4CBA3107E06AC7EA /* Build configuration list for PBXNativeTarget "ZCamTests" */;
+			buildPhases = (
+				2B4FC8C776ED5B3AF5A5C6F0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZCamTests;
+			packageProductDependencies = (
+			);
+			productName = ZCamTests;
+			productReference = AC58FE2AF5B8DE20FB434CEB /* ZCamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ED2A7790045874AAE682D472 /* ZCamPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E0968987ED43DCD02035256 /* Build configuration list for PBXNativeTarget "ZCamPhone" */;
+			buildPhases = (
+				DF4A317021B0D7AA8D0E2711 /* Sources */,
+				6C9A304D1D415825DB0F9E36 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZCamPhone;
+			packageProductDependencies = (
+			);
+			productName = ZCamPhone;
+			productReference = BC078613D8176DFD28515159 /* ZCamPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6C04A0A0618D3D988CD2D4B8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					40855C4422CDEE066FA1A7D6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					4B84CAEAE75A09B96520E1A9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					67D23CEABB4AEE2EE1278D85 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					81A018C81E29ECF1BF307FA1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					ED2A7790045874AAE682D472 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F39A46E370EDEE4CBE2D60DA /* Build configuration list for PBXProject "ZCam" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = F78215712C0AA51556F87613;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D16FB639FF6ACA2FF7DF95A8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ED2A7790045874AAE682D472 /* ZCamPhone */,
+				4B84CAEAE75A09B96520E1A9 /* ZCamMac */,
+				40855C4422CDEE066FA1A7D6 /* ZCamRec */,
+				67D23CEABB4AEE2EE1278D85 /* ZCamMock */,
+				81A018C81E29ECF1BF307FA1 /* ZCamTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		06987C2B15B48F429ADCD5B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B7AA50EF6BBBB56AEF6DCBD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C9A304D1D415825DB0F9E36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6D47A3EAB00F5974E3F1379 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0CA07530E347F2D45CF164A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C90216A40773E3419138CF8B /* AppModel.swift in Sources */,
+				2B6726D0CADCFE0E2C20F4FA /* BinaryIO.swift in Sources */,
+				B4A15990E26258E9101538BD /* ByteStream.swift in Sources */,
+				48CE9231493BA0B2FD3EDE4B /* ConnectionManager.swift in Sources */,
+				56137BB1AE2F3A871ABA3112 /* ContentView.swift in Sources */,
+				5758CAD6C283944AF04B6535 /* ControlPanel.swift in Sources */,
+				7AEADC73181FD5247B414376 /* FileVerifier.swift in Sources */,
+				BB49D7388EDF9A965C9B2783 /* HEVCEncoder.swift in Sources */,
+				48DAA1F35BCF6AFC67A3FB34 /* MediaAssembler.swift in Sources */,
+				B80C3838C72B9F176C14A8A6 /* MediaPayloads.swift in Sources */,
+				41C767832DCB6752496B171D /* Models.swift in Sources */,
+				CE0A9738558D73D7F8ACB0A2 /* PhoneLink.swift in Sources */,
+				83C99EE6EA326750931BBF98 /* PreviewArea.swift in Sources */,
+				362F4957A107F66C02A1E183 /* PreviewRenderer.swift in Sources */,
+				85CB2EA47070177BB6EE595A /* Recorder.swift in Sources */,
+				8FE52ED3D800A52657193C55 /* SessionController.swift in Sources */,
+				397F45FA7742D55A5DBE426E /* StreamServer.swift in Sources */,
+				AD6540A575E006FEA4687EEF /* Usbmux.swift in Sources */,
+				A7B5336049592C73DAC283F2 /* WireProtocol.swift in Sources */,
+				FA44BB82E771098B477A5865 /* ZCamMacApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0E11F138784DA0E1CE1F486E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5153E43C0C7F88D8AD85C64B /* BinaryIO.swift in Sources */,
+				F5F4E162432F8120807947D0 /* ByteStream.swift in Sources */,
+				8EA7274263D0EECDEF7284AF /* ConnectionManager.swift in Sources */,
+				0B22F89C6A9C792984F73706 /* FileVerifier.swift in Sources */,
+				6411ADA632860C0666BE16D5 /* HEVCEncoder.swift in Sources */,
+				E107B6828BD661E728D88A06 /* MediaAssembler.swift in Sources */,
+				467F548D26DFEADE09CA27DF /* MediaPayloads.swift in Sources */,
+				057141D8B4458708E081D279 /* Models.swift in Sources */,
+				C83DC774150440ECA09D535B /* PhoneLink.swift in Sources */,
+				EB734C420757EDD922D66C5B /* Recorder.swift in Sources */,
+				BEE38DD66F7DB437AB25C79B /* SessionController.swift in Sources */,
+				09A2FFD76224A965B3EA5CE5 /* StreamServer.swift in Sources */,
+				351FC3EF74F2C90ACCCD91CC /* Usbmux.swift in Sources */,
+				C3915A24F40C1BB0F26F135B /* WireProtocol.swift in Sources */,
+				C92D0265504135602108F257 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B4FC8C776ED5B3AF5A5C6F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4544796DCFBD9A058D14944 /* BinaryIO.swift in Sources */,
+				70C5DBD9116B18763B0D9E44 /* ByteStream.swift in Sources */,
+				A244F895E228D222A24990F6 /* ConnectionManager.swift in Sources */,
+				9386BA85F3E08AEAC88B1D36 /* FileVerifier.swift in Sources */,
+				0062D8171EB6DC7F7B524117 /* HEVCEncoder.swift in Sources */,
+				AC42F1FF2B6214F38F2D2B7E /* MediaAssembler.swift in Sources */,
+				E45E715743756E3404017B92 /* MediaPayloads.swift in Sources */,
+				FEF76E37534338579275926A /* Models.swift in Sources */,
+				1CB0F05EC38FD66989CBB4EF /* PhoneLink.swift in Sources */,
+				4FAD0F439803DA4CA808C083 /* ProtocolTests.swift in Sources */,
+				41223EB60F5E8E698CF55DB7 /* Recorder.swift in Sources */,
+				9725F163F3B30C085C532595 /* SessionController.swift in Sources */,
+				9D626251DF5F69CBAD597B2C /* StreamServer.swift in Sources */,
+				10288CBFAEC97CA9AFC5DE22 /* Usbmux.swift in Sources */,
+				10CB409859EF7D541E4A6BF5 /* WireProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6FDC1BA5CC0CB206C733959 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E798A782291C280B9D67403 /* BinaryIO.swift in Sources */,
+				2F3E5FC1B66F28DF5EA3B2E1 /* HEVCEncoder.swift in Sources */,
+				3EC6BE91BA0CCC90CE7AE3E3 /* MediaPayloads.swift in Sources */,
+				58E9BBE6D4BE1F1BEFBF5956 /* Models.swift in Sources */,
+				3D5B8239DF8A9DC8EE0E3F56 /* StreamServer.swift in Sources */,
+				00ACFF9A90DD8D4EA4F1CEC7 /* WireProtocol.swift in Sources */,
+				2AC8429B9EB153E1F118F43E /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF4A317021B0D7AA8D0E2711 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFC6BD691EB4C3FC506DE9C3 /* AudioPCM.swift in Sources */,
+				C7C5F6B007D1322BF5F43AFC /* BinaryIO.swift in Sources */,
+				62CF9234FA1209B5D896A655 /* CameraController.swift in Sources */,
+				AC9BAFB6EBB619780528AF97 /* HEVCEncoder.swift in Sources */,
+				9F3CC6DD35D05CF317FAA68E /* MediaPayloads.swift in Sources */,
+				9F5574B497C17B29FC530B32 /* Models.swift in Sources */,
+				1765A5A6835A71E56E2BC11E /* PhoneController.swift in Sources */,
+				3CEABEE61C0AB10E2EB84CB7 /* PhoneView.swift in Sources */,
+				6BA01B307BF417B1CB7CB0FB /* StreamServer.swift in Sources */,
+				AC0F72A6D21190EBCD6D2AEE /* WireProtocol.swift in Sources */,
+				FBB1D7306B12A89D90661AAB /* ZCamPhoneApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		192517999FF2B2409F11C57B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = zcammock;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		37507E122BB1C25747DEE0BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ZCAM_BUNDLE_PREFIX).zcam.tests";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3CCC04C393B361F63183C2D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A547B24D1D51DEA7FFD0CD89 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4A2CA20C2E0D40F16F0AAD9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = iOS/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ZCAM_BUNDLE_PREFIX).zcam";
+				PRODUCT_NAME = ZCamPhone;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		792EA58C852B63F23A78DFAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ZCAM_BUNDLE_PREFIX).zcam.tests";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		7EEDFD2A3FA0290D3457A2CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = macOS/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ZCAM_BUNDLE_PREFIX).zcam.mac";
+				PRODUCT_NAME = ZCam;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9FD7EB56E7E71848DD47AE46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = zcammock;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A4FE51CD1BD76F6729695F7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = zcamrec;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A8842EFF9B8646413582C576 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = zcamrec;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		AE91D2FB184289B27549F4C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A547B24D1D51DEA7FFD0CD89 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D1AD4D75A39074C1466A738A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = macOS/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ZCAM_BUNDLE_PREFIX).zcam.mac";
+				PRODUCT_NAME = ZCam;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DE537DC3D31B0332E506C8E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = iOS/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ZCAM_BUNDLE_PREFIX).zcam";
+				PRODUCT_NAME = ZCamPhone;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		89A20AD028BF70B3AE3FE0DB /* Build configuration list for PBXNativeTarget "ZCamMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EEDFD2A3FA0290D3457A2CB /* Debug */,
+				D1AD4D75A39074C1466A738A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		90C01CF404B940F71A0D6849 /* Build configuration list for PBXNativeTarget "ZCamRec" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4FE51CD1BD76F6729695F7B /* Debug */,
+				A8842EFF9B8646413582C576 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9E0968987ED43DCD02035256 /* Build configuration list for PBXNativeTarget "ZCamPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A2CA20C2E0D40F16F0AAD9F /* Debug */,
+				DE537DC3D31B0332E506C8E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A9D2004E3F42F17733F9B3C2 /* Build configuration list for PBXNativeTarget "ZCamMock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				192517999FF2B2409F11C57B /* Debug */,
+				9FD7EB56E7E71848DD47AE46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EEB30F8D4CBA3107E06AC7EA /* Build configuration list for PBXNativeTarget "ZCamTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37507E122BB1C25747DEE0BC /* Debug */,
+				792EA58C852B63F23A78DFAE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F39A46E370EDEE4CBE2D60DA /* Build configuration list for PBXProject "ZCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CCC04C393B361F63183C2D7 /* Debug */,
+				AE91D2FB184289B27549F4C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6C04A0A0618D3D988CD2D4B8 /* Project object */;
+}

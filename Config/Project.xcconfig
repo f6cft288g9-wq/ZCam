@@ -1,0 +1,6 @@
+// 公开默认配置（提交到 Git）
+// 请勿直接在这里填写真实 Team ID；请复制 Local.xcconfig.example 为 Local.xcconfig 后在本地填写。
+DEVELOPMENT_TEAM =
+ZCAM_BUNDLE_PREFIX = com.example.zcam
+
+#include? "Local.xcconfig"
